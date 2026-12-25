@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="272" viewBox="0 0 1200 272">
+  <defs>
+    <linearGradient id="leftBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#121215"/>
+      <stop offset="100%" stop-color="#0B0B0D"/>
+    </linearGradient>
+    <radialGradient id="amberDot" cx="8%" cy="15%" r="55%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <style>
+    @keyframes blink { 0%,49% { opacity: 1; } 50%,100% { opacity: 0; } }
+    .cursor { animation: blink 1.1s steps(1) infinite; }
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+    .mono { font-family: 'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  </style>
+
+  <!-- Left thesis card -->
+  <rect x="1" y="1" width="676" height="270" rx="16" fill="url(#leftBg)" stroke="#232328" stroke-width="1"/>
+  <rect x="1" y="1" width="676" height="270" rx="16" fill="url(#amberDot)"/>
+  <text x="36" y="42" class="mono" font-size="11" fill="#F4F4F5" letter-spacing="2">THESIS // 00</text>
+  <text x="36" y="88" class="sans" font-size="31" font-weight="700" fill="#F4F4F5" letter-spacing="-0.6">Less hype. <tspan fill="#F4F4F5">More working systems.</tspan></text>
+  <text x="36" y="128" class="sans" font-size="15.5" fill="#A1A1AA">I connect ML research with production engineering — from sub-visual</text>
+  <text x="36" y="152" class="sans" font-size="15.5" fill="#A1A1AA">cardiac deepfake forensics and real-time ASL gesture recognition to</text>
+  <text x="36" y="176" class="sans" font-size="15.5" fill="#A1A1AA">Vision RAG pipelines, local-first agents, and cross-platform apps.</text>
+
+  <g class="mono" font-size="11" font-weight="600">
+    <rect x="36" y="210" width="142" height="30" rx="15" fill="#16161A" stroke="#2E2E36" stroke-width="1"/>
+    <text x="107" y="229" fill="#F4F4F5" text-anchor="middle" letter-spacing="0.8">END-TO-END</text>
+
+    <rect x="190" y="210" width="136" height="30" rx="15" fill="#16161A" stroke="#2E2E36" stroke-width="1"/>
+    <text x="258" y="229" fill="#D4D4D8" text-anchor="middle" letter-spacing="0.8">LOCAL-FIRST</text>
+
+    <rect x="338" y="210" width="166" height="30" rx="15" fill="#16161A" stroke="#2E2E36" stroke-width="1"/>
+    <text x="421" y="229" fill="#D4D4D8" text-anchor="middle" letter-spacing="0.8">LATENCY-OBSESSED</text>
+  </g>
+
+  <!-- Right IDE code card -->
+  <rect x="698" y="1" width="501" height="270" rx="16" fill="#0D0D10" stroke="#232328" stroke-width="1"/>
+  <line x1="698" y1="42" x2="1199" y2="42" stroke="#1C1C21" stroke-width="1"/>
+  <circle cx="722" cy="22" r="4.2" fill="#3F3F46"/>
+  <circle cx="739" cy="22" r="4.2" fill="#52525B"/>
+  <circle cx="756" cy="22" r="4.2" fill="#71717A"/>
+  <text x="776" y="26" class="mono" font-size="11.5" fill="#A1A1AA">~/rai-farhan/identity.ts</text>
+
+  <g class="mono" font-size="13">
+    <text x="720" y="76" fill="#52525B">01</text>
+    <text x="752" y="76"><tspan fill="#FFFFFF" font-weight="600">export const</tspan><tspan fill="#F4F4F5"> </tspan><tspan fill="#E4E4E7">engineer</tspan><tspan fill="#63636B"> = </tspan><tspan fill="#A1A1AA">&#123;</tspan></text>
+
+    <text x="720" y="102" fill="#52525B">02</text>
+    <text x="772" y="102"><tspan fill="#A1A1AA">name: </tspan><tspan fill="#F4F4F5">"Rai Farhan"</tspan><tspan fill="#63636B">,</tspan></text>
+
+    <text x="720" y="128" fill="#52525B">03</text>
+    <text x="772" y="128"><tspan fill="#A1A1AA">base: </tspan><tspan fill="#F4F4F5">"Pakistan"</tspan><tspan fill="#63636B">,</tspan></text>
+
+    <text x="720" y="154" fill="#52525B">04</text>
+    <text x="772" y="154"><tspan fill="#A1A1AA">domains: </tspan><tspan fill="#63636B">[</tspan><tspan fill="#D4D4D8">"CV"</tspan><tspan fill="#63636B">, </tspan><tspan fill="#D4D4D8">"RAG"</tspan><tspan fill="#63636B">, </tspan><tspan fill="#D4D4D8">"Audio"</tspan><tspan fill="#63636B">, </tspan><tspan fill="#D4D4D8">"Apps"</tspan><tspan fill="#63636B">],</tspan></text>
+
+    <text x="720" y="180" fill="#52525B">05</text>
+    <text x="772" y="180"><tspan fill="#A1A1AA">motto: </tspan><tspan fill="#F4F4F5">"Build &#8594; Measure &#8594; Ship"</tspan><tspan fill="#63636B">,</tspan></text>
+
+    <text x="720" y="206" fill="#52525B">06</text>
+    <text x="772" y="206"><tspan fill="#A1A1AA">status: </tspan><tspan fill="#FFFFFF">"shipping_daily"</tspan></text>
+
+    <text x="720" y="232" fill="#52525B">07</text>
+    <text x="752" y="232" fill="#A1A1AA">&#125;;</text>
+    <rect x="776" y="219" width="8" height="15" rx="1" fill="#F4F4F5" class="cursor"/>
+  </g>
+</svg>

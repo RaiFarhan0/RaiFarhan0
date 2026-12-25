@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="388" height="304" viewBox="0 0 388 304">
+  <defs>
+    <linearGradient id="bg_deepfake" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#131316"/>
+      <stop offset="100%" stop-color="#0B0B0E"/>
+    </linearGradient>
+    <radialGradient id="gl_deepfake" cx="75%" cy="15%" r="60%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bd_deepfake" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.22"/>
+      <stop offset="50%" stop-color="#27272A" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#1F1F24" stop-opacity="0.9"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+    .mono { font-family: 'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    
+  </style>
+  <rect x="1" y="1" width="386" height="302" rx="16" fill="url(#bg_deepfake)" stroke="url(#bd_deepfake)" stroke-width="1.2"/>
+  <rect x="1" y="1" width="386" height="302" rx="16" fill="url(#gl_deepfake)"/>
+
+  <!-- Top artwork bay -->
+  <rect x="16" y="16" width="356" height="128" rx="10" fill="#0B0B0D" stroke="#222227" stroke-width="1"/>
+  
+  <!-- Geometric face landmark mesh -->
+  <g transform="translate(80, 82)" stroke="#D4D4D8" stroke-width="0.9" fill="none" opacity="0.75">
+    <polygon points="0,-38 26,-24 30,8 14,34 0,40 -14,34 -30,8 -26,-24"/>
+    <line x1="-26" y1="-24" x2="26" y2="-24" opacity="0.45"/>
+    <line x1="-30" y1="8" x2="30" y2="8" opacity="0.45"/>
+    <line x1="0" y1="-38" x2="0" y2="40" opacity="0.45"/>
+    <!-- ROI boxes -->
+    <rect x="-22" y="-4" width="14" height="10" rx="2" stroke="#F4F4F5" stroke-width="1.2" opacity="1"/>
+    <rect x="8" y="-4" width="14" height="10" rx="2" stroke="#F4F4F5" stroke-width="1.2" opacity="1"/>
+    <circle cx="0" cy="-38" r="2.2" fill="#D4D4D8"/>
+    <circle cx="26" cy="-24" r="2" fill="#D4D4D8"/>
+    <circle cx="-26" cy="-24" r="2" fill="#D4D4D8"/>
+    <circle cx="0" cy="40" r="2.2" fill="#F4F4F5"/>
+  </g>
+  <!-- BVP trace -->
+  <path d="M142,88 L166,88 L174,80 L182,88 L194,88 L200,98 L208,48 L216,104 L224,84 L234,88 L256,88 L264,78 L272,88 L286,88 L292,98 L300,52 L308,100 L316,84 L328,88 L354,88"
+        fill="none" stroke="#F4F4F5" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="352" y="42" class="mono" font-size="9.5" fill="#E4E4E7" text-anchor="end">rPPG · COH 0.94</text>
+
+
+  <!-- Status pill -->
+  <rect x="28" y="28" width="114" height="22" rx="11" fill="#121215" stroke="#F4F4F5" stroke-opacity="0.6" stroke-width="1"/>
+  <circle cx="40" cy="39" r="3" fill="#F4F4F5"/>
+  <text x="50" y="43" class="mono" font-size="9.5" font-weight="600" fill="#F4F4F5" letter-spacing="0.9">BIOMETRIC CV</text>
+
+  <!-- Title & copy -->
+  <text x="24" y="182" class="sans" font-size="22" font-weight="700" fill="#F4F4F5" letter-spacing="-0.3">Blood-Flow Forensics</text>
+  <text x="24" y="210" class="sans" font-size="13.2" fill="#A1A1AA">Non-contact deepfake detector via capillary</text>
+  <text x="24" y="230" class="sans" font-size="13.2" fill="#A1A1AA">pulse (BVP) and cross-spectral coherence.</text>
+
+  <!-- Tags + CTA -->
+  <rect x="24" y="256" width="84" height="24" rx="5" fill="#18181C" stroke="#2A2A32" stroke-width="1"/><text x="66.0" y="272" class="mono" font-size="10.2" fill="#D4D4D8" text-anchor="middle">MediaPipe</text><rect x="115" y="256" width="63" height="24" rx="5" fill="#18181C" stroke="#2A2A32" stroke-width="1"/><text x="146.5" y="272" class="mono" font-size="10.2" fill="#D4D4D8" text-anchor="middle">OpenCV</text><rect x="185" y="256" width="56" height="24" rx="5" fill="#18181C" stroke="#2A2A32" stroke-width="1"/><text x="213.0" y="272" class="mono" font-size="10.2" fill="#D4D4D8" text-anchor="middle">SciPy</text>
+  <text x="364" y="272" class="mono" font-size="11" font-weight="700" fill="#F4F4F5" text-anchor="end">REPO ↗</text>
+</svg>

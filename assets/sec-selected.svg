@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="54" viewBox="0 0 1200 54">
+  <style>
+    .mono { font-family: 'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+  </style>
+  <rect x="2" y="14" width="38" height="26" rx="6" fill="#16161A" stroke="#2E2E36" stroke-width="1"/>
+  <text x="21" y="31" class="mono" font-size="12" font-weight="700" fill="#F4F4F5" text-anchor="middle">01</text>
+  <text x="56" y="32" class="sans" font-size="16" font-weight="700" fill="#F4F4F5" letter-spacing="2.8">FLAGSHIP SYSTEMS</text>
+  <line x1="274" y1="27" x2="1086" y2="27" stroke="#242429" stroke-width="1"/>
+  <circle cx="1086" cy="27" r="2.6" fill="#A1A1AA"/>
+  <text x="1196" y="31" class="mono" font-size="11" fill="#63636B" letter-spacing="1.8" text-anchor="end">SPOTLIGHT</text>
+</svg>

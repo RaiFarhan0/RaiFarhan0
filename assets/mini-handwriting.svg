@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="388" height="194" viewBox="0 0 388 194">
+  <defs>
+    <linearGradient id="mb_handwriting" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#121215"/>
+      <stop offset="100%" stop-color="#0B0B0D"/>
+    </linearGradient>
+    <radialGradient id="mg_handwriting" cx="90%" cy="20%" r="55%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <style>
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+    .mono { font-family: 'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  </style>
+  <rect x="1" y="1" width="386" height="192" rx="14" fill="url(#mb_handwriting)" stroke="#232328" stroke-width="1"/>
+  <rect x="1" y="1" width="386" height="192" rx="14" fill="url(#mg_handwriting)"/>
+  <line x1="22" y1="1" x2="110" y2="1" stroke="#52525B" stroke-width="1.5" opacity="0.9"/>
+
+  <text x="22" y="34" class="mono" font-size="10.2" font-weight="600" fill="#F4F4F5" letter-spacing="1.4">GENERATIVE STUDIO</text>
+  <text x="22" y="68" class="sans" font-size="20" font-weight="700" fill="#F4F4F5" letter-spacing="-0.2">Handwriting Studio</text>
+  <text x="22" y="96" class="sans" font-size="12.8" fill="#A1A1AA">Vector SVG &amp; 300 DPI PNG synthesis</text>
+  <text x="22" y="115" class="sans" font-size="12.8" fill="#A1A1AA">with wrist-arc &amp; ink diffusion physics.</text>
+
+  <!-- Right mini illustration -->
+  <g transform="translate(278, 22)">
+    <rect width="88" height="88" rx="10" fill="#0B0B0D" stroke="#222227" stroke-width="1"/>
+    
+  <path d="M16,60 C24,20 40,70 50,30 C58,12 68,54 74,38" fill="none" stroke="#F4F4F5" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="24" y1="20" x2="40" y2="70" stroke="#D4D4D8" stroke-width="0.9" stroke-dasharray="2 2" opacity="0.55"/>
+  <circle cx="24" cy="20" r="2.4" fill="#D4D4D8"/><circle cx="50" cy="30" r="2.4" fill="#D4D4D8"/>
+  <circle cx="16" cy="60" r="2.2" fill="#F4F4F5"/><circle cx="74" cy="38" r="2.2" fill="#F4F4F5"/>
+
+  </g>
+
+  <line x1="22" y1="144" x2="366" y2="144" stroke="#202025" stroke-width="1"/>
+  <text x="22" y="170" class="mono" font-size="10.8" fill="#9A9AA3">Python · FastAPI · SVG</text>
+  <text x="366" y="170" class="mono" font-size="11" font-weight="700" fill="#F4F4F5" text-anchor="end">REPO &#8599;</text>
+</svg>
