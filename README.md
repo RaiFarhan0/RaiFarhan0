@@ -9,13 +9,13 @@
 
 <!-- ACTION BAR -->
 <p>
-  <a href="https://night-cast.vercel.app/"><img src="https://img.shields.io/badge/LIVE%3A%20NIGHTCAST-F5A623?style=for-the-badge&logo=vercel&logoColor=07080A" alt="NightCast Live Demo"/></a>
+  <a href="https://night-cast.vercel.app/"><img src="https://img.shields.io/badge/LIVE%3A%20NIGHTCAST-F4F4F5?style=for-the-badge&logo=vercel&logoColor=09090B" alt="NightCast Live Demo"/></a>
   &nbsp;
-  <a href="https://github.com/RaiFarhan0?tab=repositories"><img src="https://img.shields.io/badge/REPOSITORIES-0C0E13?style=for-the-badge&logo=github&logoColor=F4F6F9" alt="GitHub Repositories"/></a>
+  <a href="https://github.com/RaiFarhan0?tab=repositories"><img src="https://img.shields.io/badge/REPOSITORIES-111113?style=for-the-badge&logo=github&logoColor=F4F4F5" alt="GitHub Repositories"/></a>
   &nbsp;
-  <a href="mailto:raifarhan003@gmail.com"><img src="https://img.shields.io/badge/CONTACT-0C0E13?style=for-the-badge&logo=gmail&logoColor=5CE1E6" alt="Email Rai Farhan"/></a>
+  <a href="mailto:raifarhan003@gmail.com"><img src="https://img.shields.io/badge/CONTACT-111113?style=for-the-badge&logo=gmail&logoColor=F4F4F5" alt="Email Rai Farhan"/></a>
   &nbsp;
-  <a href="https://www.linkedin.com/"><img src="https://img.shields.io/badge/LINKEDIN-0C0E13?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI0Y1QTYyMyI+PHBhdGggZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzcgMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYy0xLjE0NCAwLTIuMDYzLS45MjYtMi4wNjMtMi4wNjUgMC0xLjEzOC45Mi0yLjA2MyAyLjA2My0yLjA2MyAxLjE0IDAgMi4wNjQuOTI1IDIuMDY0IDIuMDYzIDAgMS4xMzktLjkyNSAyLjA2NS0yLjA2NCAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8+PC9zdmc+" alt="LinkedIn"/></a>
+  <a href="https://www.linkedin.com/"><img src="https://img.shields.io/badge/LINKEDIN-111113?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI0Y0RjRGNSI+PHBhdGggZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzcgMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYy0xLjE0NCAwLTIuMDYzLS45MjYtMi4wNjMtMi4wNjUgMC0xLjEzOC45Mi0yLjA2MyAyLjA2My0yLjA2MyAxLjE0IDAgMi4wNjQuOTI1IDIuMDY0IDIuMDYzIDAgMS4xMzktLjkyNSAyLjA2NS0yLjA2NCAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8+PC9zdmc+" alt="LinkedIn"/></a>
 </p>
 
 <br/>
@@ -107,25 +107,21 @@
 <!-- 05 LIVE TELEMETRY -->
 <img width="100%" src="./assets/sec-activity.svg" alt="05 Live Telemetry"/>
 
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=RaiFarhan0&theme=github_dark" alt="RaiFarhan0 GitHub Activity Profile"/>
-
-<br/><br/>
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=RaiFarhan0&layout=donut&langs_count=6&disable_animations=true&bg_color=0C0E13&title_color=F4F6F9&text_color=9AA4B2&border_color=1F2430"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=RaiFarhan0&layout=donut&langs_count=6&disable_animations=true&bg_color=111113&title_color=F4F4F5&text_color=A1A1AA&border_color=232328"/>
   <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=RaiFarhan0&layout=donut&langs_count=6&disable_animations=true&bg_color=FFFFFF&title_color=18181B&text_color=52525B&border_color=E4E4E7"/>
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RaiFarhan0&layout=donut&langs_count=6&disable_animations=true&bg_color=0C0E13&title_color=F4F6F9&text_color=9AA4B2&border_color=1F2430" alt="Top Languages"/>
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RaiFarhan0&layout=donut&langs_count=6&disable_animations=true&bg_color=111113&title_color=F4F4F5&text_color=A1A1AA&border_color=232328" alt="Top Languages"/>
 </picture>
 &nbsp;&nbsp;
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=RaiFarhan0&disable_animations=true&background=0C0E13&border=1F2430&stroke=F5A623&ring=F5A623&fire=FFD166&currStreakLabel=F5A623&sideLabels=9AA4B2&currStreakNum=F4F6F9&sideNums=F4F6F9&dates=646E7D"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=RaiFarhan0&disable_animations=true&background=FFFFFF&border=E4E4E7&stroke=D97706&ring=D97706&fire=F5A623&currStreakLabel=D97706&sideLabels=52525B&currStreakNum=18181B&sideNums=18181B&dates=71717A"/>
-  <img height="175" src="https://streak-stats.demolab.com/?user=RaiFarhan0&disable_animations=true&background=0C0E13&border=1F2430&stroke=F5A623&ring=F5A623&fire=FFD166&currStreakLabel=F5A623&sideLabels=9AA4B2&currStreakNum=F4F6F9&sideNums=F4F6F9&dates=646E7D" alt="GitHub Streak"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=RaiFarhan0&disable_animations=true&background=111113&border=232328&stroke=E4E4E7&ring=E4E4E7&fire=FFFFFF&currStreakLabel=F4F4F5&sideLabels=A1A1AA&currStreakNum=F4F4F5&sideNums=F4F4F5&dates=63636B"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=RaiFarhan0&disable_animations=true&background=FFFFFF&border=E4E4E7&stroke=27272A&ring=27272A&fire=18181B&currStreakLabel=18181B&sideLabels=52525B&currStreakNum=18181B&sideNums=18181B&dates=71717A"/>
+  <img height="175" src="https://streak-stats.demolab.com/?user=RaiFarhan0&disable_animations=true&background=111113&border=232328&stroke=E4E4E7&ring=E4E4E7&fire=FFFFFF&currStreakLabel=F4F4F5&sideLabels=A1A1AA&currStreakNum=F4F4F5&sideNums=F4F4F5&dates=63636B" alt="GitHub Streak"/>
 </picture>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=RaiFarhan0&label=DOSSIER+VIEWS&color=F5A623&labelColor=0C0E13&style=for-the-badge" alt="Dossier views"/>
+<img src="https://komarev.com/ghpvc/?username=RaiFarhan0&label=DOSSIER+VIEWS&color=27272A&labelColor=111113&style=for-the-badge" alt="Dossier views"/>
 
 <br/><br/>
 
